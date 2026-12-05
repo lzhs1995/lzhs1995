@@ -37,7 +37,7 @@ Each has its own role and version; the preview runs separately from the current 
 | [Thesis refiner](https://github.com/lzhs1995/thesis-refiner) | Evidence-traced revision of empirical manuscripts with local verification and NotebookLM review |
 | [Academic Word revision](https://github.com/lzhs1995/officecli-word-revision) | Native Word revisions, thesis-format checks and Zotero field preservation |
 | [Research framework diagrams](https://github.com/lzhs1995/yang-ppt-framework) | Agent skill for academic framework diagrams laid out as native PowerPoint boxes and connectors |
-| [Academic LLM wiki](https://github.com/lzhs1995/academic-llm-wiki) | An Obsidian research vault shared by several agents, with citation and link validators |
+| [Academic LLM wiki](https://github.com/lzhs1995/academic-llm-wiki) | A research-vault template for Obsidian, shared by several agents, with citation and link validators |
 
 [RUC thesisdown](https://github.com/lzhs1995/RUC-thesisdown) is a **planned** bookdown
 template. Template source files have not been published yet.
@@ -95,7 +95,7 @@ Word 原生修訂，以及程式代理之間的協作。
 | [論文精煉助手](https://github.com/lzhs1995/thesis-refiner) | 依證據修訂實證論文，結合本機核查與 NotebookLM 審閱 |
 | [學術 Word 修訂工具](https://github.com/lzhs1995/officecli-word-revision) | Word 原生修訂、論文格式檢查與 Zotero 引文欄位保留 |
 | [研究架構圖](https://github.com/lzhs1995/yang-ppt-framework) | 學術框架圖與原生 PowerPoint 方框連線排版的代理技能 |
-| [學術 LLM 知識庫](https://github.com/lzhs1995/academic-llm-wiki) | 多個代理共用的 Obsidian 研究知識庫，附引用與連結驗證器 |
+| [學術 LLM 知識庫](https://github.com/lzhs1995/academic-llm-wiki) | 多個代理共用的 Obsidian 研究知識庫模板，附引用與連結驗證器 |
 
 [人大論文範本](https://github.com/lzhs1995/RUC-thesisdown)為 **bookdown 範本規劃**，
 目前尚未發布範本原始碼。
@@ -121,8 +121,8 @@ Word 原生修訂，以及程式代理之間的協作。
 
 ## Videos · 影片
 
-Each project README describes what its video shows. Lengths are as shown by the YouTube player.
-各專案 README 說明影片的內容；片長以 YouTube 播放器顯示為準。
+Each project README describes what its video shows; the Pragma tour is described on its YouTube page. Lengths are as shown by the YouTube player.
+各專案 README 說明影片的內容；Pragma 導覽的說明見其 YouTube 頁面。片長以 YouTube 播放器顯示為準。
 
 ### Stata
 
@@ -258,8 +258,8 @@ Each project README describes what its video shows. Lengths are as shown by the 
 <td width="50%" valign="top">
 <a href="https://www.youtube.com/watch?v=zDE2Fpnpqgo"><img src="https://i.ytimg.com/vi/zDE2Fpnpqgo/maxresdefault.jpg" alt="Pragma 訪客導覽｜從研究流程目錄找到 DID 文獻復現案例" width="360"></a>
 <br><b><a href="https://github.com/Jui-peng">Jui-peng</a></b>
-<br>A visitor goes from the Pragma community homepage to a research case in the gallery and its related garden page.
-<br>從社群首頁進入案例展示，沿著一個研究案例找到對應的花園頁面。
+<br>A visitor goes from the Pragma community homepage to a research case in the gallery and its related Garden page.
+<br>從社群首頁進入案例展示，沿著一個研究案例找到對應的 Garden 頁面。
 <br><sub><a href="https://www.youtube.com/watch?v=zDE2Fpnpqgo">Public site tour / 公開網站導覽 1:18</a></sub>
 </td>
 </tr>
