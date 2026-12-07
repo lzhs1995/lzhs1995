@@ -143,9 +143,16 @@ Each project README describes what its video shows; the Pragma tour is described
 <br><sub><a href="https://www.youtube.com/watch?v=A7YuiUoPKx4">Demo / 示範 1:30</a></sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.youtube.com/watch?v=tabven3H5X4"><img src="https://i.ytimg.com/vi/tabven3H5X4/maxresdefault.jpg" alt="兩個 Stata 會話能同時跑嗎？｜Stata Workbench Next 開發線預覽" width="360"></a>
+<br><b><a href="https://github.com/lzhs1995/stata-workbench-next">stata-workbench-next</a></b>
+<br>Two named Stata sessions run concurrently on separate ports and keep their datasets independent.
+<br>兩個具名 Stata 工作階段透過不同連接埠並行執行，並各自保留自己的資料集。
+<br><sub><a href="https://www.youtube.com/watch?v=tabven3H5X4">Demo / 示範 1:36</a></sub>
+</td>
+</tr>
 </table>
-
-<!-- placeholder: stata-workbench-next demo not yet recorded; add a cell here after its public read-back passes -->
 
 ### R and Mplus · R 與 Mplus
 
