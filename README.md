@@ -1,6 +1,6 @@
 # Ruipeng LU · 盧瑞鵬
 
-**English** · [繁體中文](#繁體中文) · [Videos / 影片](#videos) · [Maintenance / 維護清單](MAINTENANCE.md) · [Q&A / 問答](https://github.com/lzhs1995/multi-agent-collaboration/discussions)
+**English** · [繁體中文](#繁體中文) · [Videos / 影片](VIDEOS.md) · [Maintenance / 維護清單](MAINTENANCE.md) · [Q&A / 問答](https://github.com/lzhs1995/multi-agent-collaboration/discussions)
 
 PhD student in Gerontology at **Renmin University of China**.
 
@@ -11,7 +11,7 @@ native Word revision and coordination between coding agents.
 
 ## Research tools
 
-Grouped by workflow. Most projects have a short demo; see [Videos](#videos).
+Grouped by workflow. Most projects have a short demo; see [Videos](VIDEOS.md).
 
 ### Stata
 
@@ -69,7 +69,7 @@ Word 原生修訂，以及程式代理之間的協作。
 
 ### 研究工具
 
-依工作流程分組。多數專案附有簡短示範，見[影片](#videos)。
+依工作流程分組。多數專案附有簡短示範，見[影片](VIDEOS.md)。
 
 #### Stata
 
