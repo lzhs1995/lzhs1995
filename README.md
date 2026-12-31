@@ -27,8 +27,8 @@ Each has its own role and version; the preview runs separately from the current 
 
 | Project | Purpose |
 | --- | --- |
-| [RStudio agent workbench](https://github.com/lzhs1995/clauder-rstudio-workbench) | ClaudeR connections, descriptive tables and paired CMAverse mediation workflows |
-| [Mplus methods notes](https://github.com/lzhs1995/mplus-methods-notes) | Mediation, moderation and latent transition analysis, with documented examples |
+| [RStudio agent workbench](https://github.com/lzhs1995/clauder-rstudio-workbench) | ClaudeR connections, `compareGroups` descriptive tables, paired `CMAverse` mediation and `MplusAutomation` R+Mplus workflows |
+| [`mplusautomation-guide` skill](https://github.com/lzhs1995/clauder-rstudio-workbench/tree/main/skills/mplusautomation-guide) | Calling Mplus from RStudio via `MplusAutomation` across 12 dyadic and latent-variable families (APIM, MED/MOD, LPA/LTA/MS-LTA, PP-LGCM) with R visualization and tables; absorbs **archived** [`mplus-methods-notes`](https://github.com/lzhs1995/mplus-methods-notes) |
 
 ### Thesis writing
 
@@ -85,8 +85,8 @@ Word 原生修訂，以及程式代理之間的協作。
 
 | 專案 | 用途 |
 | --- | --- |
-| [RStudio 代理工作臺](https://github.com/lzhs1995/clauder-rstudio-workbench) | ClaudeR 連接、描述統計表與配對 CMAverse 中介分析流程 |
-| [Mplus 方法筆記](https://github.com/lzhs1995/mplus-methods-notes) | 中介、調節與潛在轉換分析，以及附說明的示例 |
+| [RStudio 代理工作臺](https://github.com/lzhs1995/clauder-rstudio-workbench) | ClaudeR 連接、`compareGroups` 描述統計表、配對 `CMAverse` 中介與 `MplusAutomation` R+Mplus 流程 |
+| [`mplusautomation-guide` 技能](https://github.com/lzhs1995/clauder-rstudio-workbench/tree/main/skills/mplusautomation-guide) | 在 RStudio 透過 `MplusAutomation` 呼叫 Mplus（12 類雙系與潛變量家族：APIM、中介／調節、LPA/LTA/MS-LTA、PP-LGCM）並以 R 出圖製表；已吸收**唯讀封存**舊庫 [`mplus-methods-notes`](https://github.com/lzhs1995/mplus-methods-notes) |
 
 #### 論文寫作
 
@@ -167,9 +167,9 @@ Each project README describes what its video shows; the Pragma tour is described
 </td>
 <td width="50%" valign="top">
 <a href="https://www.youtube.com/watch?v=r0wtwrbc3PQ"><img src="https://i.ytimg.com/vi/r0wtwrbc3PQ/maxresdefault.jpg" alt="五個 Mplus 模型，各該讀哪一行？｜Five Mplus examples with synthetic data" width="360"></a>
-<br><b><a href="https://github.com/lzhs1995/mplus-methods-notes">mplus-methods-notes</a></b>
-<br>Five Mplus models with synthetic data, and which output line to read for each.
-<br>五個以合成資料估計的 Mplus 模型，各該讀輸出的哪一行。
+<br><b><a href="https://github.com/lzhs1995/clauder-rstudio-workbench/tree/main/skills/mplusautomation-guide">skills/mplusautomation-guide</a></b> (absorbs archived <a href="https://github.com/lzhs1995/mplus-methods-notes">mplus-methods-notes</a>)
+<br>Five Mplus models with synthetic data and which output line to read before moving to R <code>MplusAutomation</code> pipelines.
+<br>五個以合成資料估計的 Mplus 模型與輸出行判讀（已併入 <code>mplusautomation-guide</code> R+Mplus 管線）。
 <br><sub><a href="https://www.youtube.com/watch?v=r0wtwrbc3PQ">Demo / 示範 1:48</a></sub>
 </td>
 </tr>
