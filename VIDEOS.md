@@ -13,7 +13,7 @@ Open a project or organization on GitHub, or choose a video by its YouTube playe
 ## R and Mplus · R 與 Mplus
 
 - [RStudio agent workbench · RStudio 代理工作臺](https://github.com/lzhs1995/clauder-rstudio-workbench) — [Overview · 概覽 0:33](https://www.youtube.com/watch?v=KRqlsSRlL88) · [Walkthrough · 詳解 3:16](https://www.youtube.com/watch?v=1LlXHFMx1-Q)
-- [Mplus methods notes · Mplus 方法筆記](https://github.com/lzhs1995/mplus-methods-notes) — [Demo · 示範 1:48](https://www.youtube.com/watch?v=r0wtwrbc3PQ)
+- [`mplusautomation-guide` (`clauder-rstudio-workbench`) · R+Mplus 代理技能](https://github.com/lzhs1995/clauder-rstudio-workbench/tree/main/skills/mplusautomation-guide)（absorbs archived [`mplus-methods-notes`](https://github.com/lzhs1995/mplus-methods-notes)） — [Synthetic `.inp` Demo · 合成示例示範 1:48](https://www.youtube.com/watch?v=r0wtwrbc3PQ)
 
 ## Thesis writing · 論文寫作
 
